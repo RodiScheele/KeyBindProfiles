@@ -1,3 +1,6 @@
+1.4.6
+- Update WoW interface versions
+
 1.4.5
 - Midnight update 
 
